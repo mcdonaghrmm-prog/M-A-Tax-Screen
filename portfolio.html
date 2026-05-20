@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tax Diligence Deal Screen Portfolio</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4efe4;
+        --panel: rgba(255, 251, 243, 0.92);
+        --ink: #1b2430;
+        --muted: #5d6572;
+        --accent: #9b2c2c;
+        --line: rgba(27, 36, 48, 0.12);
+        --shadow: 0 18px 50px rgba(36, 28, 20, 0.12);
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top left, rgba(155, 44, 44, 0.12), transparent 32%),
+          radial-gradient(circle at right, rgba(161, 98, 7, 0.12), transparent 28%),
+          linear-gradient(180deg, #fbf7ef 0%, var(--bg) 100%);
+      }
+      main {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 40px 20px 56px;
+      }
+      .hero, .panel {
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: var(--panel);
+        box-shadow: var(--shadow);
+      }
+      .hero {
+        padding: 28px;
+        margin-bottom: 22px;
+      }
+      .eyebrow {
+        margin: 0 0 10px;
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        font-size: 0.78rem;
+        font-weight: 700;
+      }
+      h1 {
+        margin: 0;
+        max-width: 12ch;
+        font-size: clamp(2.4rem, 5vw, 4.5rem);
+        line-height: 0.95;
+      }
+      .lede {
+        max-width: 54rem;
+        color: var(--muted);
+        line-height: 1.7;
+        font-size: 1.05rem;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 22px;
+      }
+      .button, .link-card {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 999px;
+        padding: 12px 18px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .button {
+        background: linear-gradient(135deg, var(--accent), #c05621);
+        color: #fff8f0;
+      }
+      .link-card {
+        background: rgba(155, 44, 44, 0.08);
+        color: var(--accent);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 22px;
+      }
+      .panel {
+        padding: 22px;
+      }
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.35rem;
+      }
+      h3 {
+        margin: 0 0 8px;
+        color: var(--accent);
+      }
+      p, li {
+        line-height: 1.65;
+      }
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+      .resume {
+        margin-top: 22px;
+        padding: 20px;
+        border-radius: 18px;
+        background: rgba(255, 250, 240, 0.9);
+        border: 1px solid var(--line);
+      }
+      code {
+        font-family: Consolas, monospace;
+        font-size: 0.95em;
+      }
+      @media (max-width: 900px) {
+        .grid { grid-template-columns: 1fr; }
+        h1 { max-width: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Portfolio Overview</p>
+        <h1>Tax-first deal analysis built from public filings.</h1>
+        <p class="lede">
+          This project is a tax diligence screening tool for potential M&amp;A transactions. It extracts signals from public 10-K disclosures, estimates tax friction on proposed synergies, and generates transaction-oriented reports that are easier for a human reviewer to discuss in diligence or interview settings.
+        </p>
+        <div class="actions">
+          <a class="button" href="./web/index.html">Open App UI</a>
+          <a class="link-card" href="./samples/sample-tax-diligence-report.md">View Sample Memo</a>
+          <a class="link-card" href="./samples/sample-tax-diligence-report.json">View Sample JSON</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>What It Demonstrates</h2>
+          <ul>
+            <li>Use of SEC/EDGAR filing data as a primary source.</li>
+            <li>Tax-focused extraction of UTBs, uncertain tax positions, and effective tax rate signals.</li>
+            <li>Translation of tax footnotes into transaction-oriented outputs.</li>
+            <li>A lightweight browser interface for demos and portfolio presentation.</li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <h2>How To Demo It Quickly</h2>
+          <ol>
+            <li>Open this portfolio page or the sample memo.</li>
+            <li>Explain that the engine uses public 10-K disclosures to screen tax risk in a buyer-target deal.</li>
+            <li>Show the sample markdown memo for an instant walkthrough.</li>
+            <li>If there is more time, open the live app and run a buyer-target screen.</li>
+          </ol>
+        </article>
+      </section>
+
+      <section class="panel resume">
+        <h3>Suggested Resume Framing</h3>
+        <p><strong>Built a tax-focused M&amp;A diligence analyzer using SEC filing data to extract uncertain tax position and effective tax rate signals, estimate tax friction on proposed synergies, and generate transaction-oriented markdown reports for deal screening.</strong></p>
+      </section>
+    </main>
+  </body>
+  </html>

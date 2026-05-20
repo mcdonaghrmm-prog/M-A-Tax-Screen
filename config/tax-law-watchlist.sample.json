@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Corporate alternative minimum tax exposure",
+    "implication": "Combined financial statement income and book-tax adjustments may alter the post-close cash tax profile and reduce modeled synergy conversion.",
+    "diligencePrompt": "Check whether the target has disclosed CAMT sensitivity, credit generation, or limitations that would scale in a larger combined group.",
+    "active": true
+  },
+  {
+    "title": "Section 174 capitalization and amortization",
+    "implication": "Mandatory capitalization of specified research expenditures can change near-term taxable income, cash taxes, and valuation of synergy programs tied to engineering or software labor.",
+    "diligencePrompt": "Model whether integration savings change the target's domestic versus foreign R&E mix and whether deferred tax assets remain realizable.",
+    "active": true
+  },
+  {
+    "title": "Pillar Two and cross-border minimum tax rules",
+    "implication": "Cross-border structures may face new top-up taxes, compliance burdens, and legal-entity redesign costs after close.",
+    "diligencePrompt": "Assess the target's jurisdiction footprint, low-tax entities, and whether merger synergies depend on structures that become inefficient under minimum tax regimes.",
+    "active": true
+  }
+]

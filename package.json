@@ -1,0 +1,18 @@
+{
+  "name": "tax-risk-sec-analyzer",
+  "version": "0.1.0",
+  "description": "Extract tax-risk tables from SEC 10-K filings and generate JSON and markdown diligence reports.",
+  "type": "module",
+  "scripts": {
+    "analyze": "node src/cli.js",
+    "web": "node src/server.js",
+    "test": "node test/run-tests.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.0",
+    "sec-api": "^3.1.5"
+  }
+}

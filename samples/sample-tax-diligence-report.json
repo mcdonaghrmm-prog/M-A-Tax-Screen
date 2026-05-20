@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "provider": "sample",
+    "dealMode": true,
+    "buyerMatchedTables": 4,
+    "targetMatchedTables": 6,
+    "synergyRealizationScore": 71.4
+  },
+  "assessment": {
+    "buyerEffectiveTaxRate": 0.23,
+    "targetEffectiveTaxRate": 0.27,
+    "pretaxSynergies": 250000000,
+    "taxAdjustedSynergyValue": 143500000,
+    "taxLeakageRatio": 0.426,
+    "executiveFlags": [
+      "Buyer: Effective tax rate sustainability: The buyer rate appears relatively stable but still warrants validation against post-close structure assumptions.",
+      "Target: Tax contingencies and FIN 48 reserves: Matched disclosures indicate elevated unrecognized tax benefits requiring deeper diligence support.",
+      "Effective tax rate alignment: Buyer and target effective tax rates are meaningfully different, which may reduce modeled synergy conversion."
+    ]
+  },
+  "notes": {
+    "purpose": "Static sample artifact for portfolio/demo use",
+    "source": "Mock data aligned to the built-in sample memo"
+  }
+}
